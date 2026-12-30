@@ -41,22 +41,41 @@ document.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el))
 /* ---------- Contact form (home page only) ---------- */
 const contactForm = document.querySelector("#contact-form");
 
-// The case study pages link here with ?project=... Any other name is ignored.
+// The offers and case study pages link here with ?project=... Any other name is ignored.
 const PROJECTS = new Map([
   ["edge-and-fade-booking", "Edge & Fade Booking"],
   ["client-portal", "Client Portal"],
   ["kindreply", "KindReply"],
+  ["business-website", "Business website, $950 CAD"],
+  ["booking-app", "Booking or request app, $2,500 CAD"],
+  ["app-rescue", "App rescue, $350 CAD"],
 ]);
 
 if (contactForm) {
-  const project = PROJECTS.get(new URLSearchParams(location.search).get("project"));
-  if (project) {
-    const note = contactForm.querySelector(".asking-about");
+  const note = contactForm.querySelector(".asking-about");
+
+  const askAbout = (search) => {
+    const project = PROJECTS.get(new URLSearchParams(search).get("project"));
+    if (!project) return;
     note.querySelector("strong").textContent = project;
     note.hidden = false;
     contactForm.elements.project.value = project;
     contactForm.elements.project.disabled = false; // now it is sent with the message
-  }
+  };
+
+  askAbout(location.search);
+
+  // Fill the form in without reloading, so anything already typed is kept
+  document.querySelector(".cards-offers").addEventListener("click", (event) => {
+    const link = event.target.closest("a");
+    if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    askAbout(link.search);
+    // Browsers don't allow this when the page is opened straight from a folder
+    if (location.protocol !== "file:") history.replaceState(null, "", link.href);
+    note.focus({ preventScroll: true });
+    document.querySelector("#contact").scrollIntoView();
+  });
 
   const status = contactForm.querySelector(".form-status");
   const sendButton = contactForm.querySelector("button");

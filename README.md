@@ -13,6 +13,7 @@ Anyone who wants to see my work, especially local business owners.
 - Business websites and web apps, with the tools used for each
 - Screenshots and live links
 - Case study pages with a short video for Edge & Fade Booking, Client Portal and KindReply
+- Offers with prices
 - Contact form
 - Phone menu and responsive layout
 

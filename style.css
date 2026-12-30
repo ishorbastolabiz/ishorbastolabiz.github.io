@@ -357,6 +357,52 @@ h1 {
   }
 }
 
+/* ---------- Offers ---------- */
+.offers {
+  border-top: 1px solid var(--line);
+}
+
+/* One card to a row until all three fit side by side */
+.cards-offers {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.card .offer-price {
+  margin: 0.6rem 0 0;
+  color: var(--accent);
+  font: 700 2rem/1.2 var(--heading-font);
+}
+
+.offer-list {
+  margin-bottom: 1.5rem;
+  padding-left: 1.2rem;
+  list-style: disc;
+}
+
+.offer-list li + li {
+  margin-top: 0.5rem;
+}
+
+.offer-list li::marker {
+  color: var(--accent);
+}
+
+.card .offer-note {
+  margin: 0 0 1.5rem;
+  font-size: 0.9375rem;
+}
+
+.offer-terms {
+  max-width: 44em;
+  margin-top: clamp(1.75rem, 3.5vw, 2.75rem);
+}
+
+@media (min-width: 1000px) {
+  .cards-offers {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 /* ---------- Business page link ---------- */
 .callout {
   border-top: 1px solid var(--line);
@@ -618,11 +664,29 @@ button.button:disabled {
 
 /* ---------- Phones ---------- */
 @media (max-width: 639px) {
+  .button {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Two buttons fill the row together, or stack if they don't fit */
+  .card-buttons .button {
+    flex: 1 1 0;
+    width: auto;
+    max-width: none;
+  }
+
   /* Without JavaScript the plain links simply stay visible */
   .site-nav {
-    gap: 0.9rem;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0 0.9rem;
     font-size: 0.9375rem;
     white-space: nowrap;
+  }
+
+  .site-nav a {
+    padding: 0.25rem 0;
   }
 
   .js .menu-button {
@@ -658,6 +722,7 @@ button.button:disabled {
     left: 0;
     right: 0;
     display: none;
+    justify-content: stretch;
     padding: 0.5rem 1.25rem 1.5rem;
     border-bottom: 1px solid var(--line);
     background: var(--bg);

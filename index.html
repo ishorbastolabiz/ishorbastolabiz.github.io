@@ -32,6 +32,7 @@
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <a href="#websites">Websites</a>
         <a href="#apps">Web apps</a>
+        <a href="#offers">Offers</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -254,6 +255,68 @@
       </div>
     </section>
 
+    <section class="section offers" id="offers">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Offers</h2>
+        </div>
+        <ul class="cards cards-offers">
+          <li class="card reveal">
+            <div class="card-body">
+              <h3>Business website</h3>
+              <p class="offer-price">$950 CAD</p>
+              <p>Ready in 5 working days, once I have your text and photos.</p>
+              <ul class="offer-list">
+                <li>Up to 5 sections or pages</li>
+                <li>Works well on phones</li>
+                <li>Contact form that goes to your email</li>
+                <li>Basic setup so Google can find you</li>
+                <li>One round of changes</li>
+              </ul>
+              <div class="card-buttons">
+                <a class="button button-solid" href="index.html?project=business-website#contact">Ask about a website</a>
+              </div>
+            </div>
+          </li>
+          <li class="card reveal">
+            <div class="card-body">
+              <h3>Booking or request app</h3>
+              <p class="offer-price">$2,500 CAD</p>
+              <p>Ready in 2 weeks, once I have your services, hours and prices.</p>
+              <ul class="offer-list">
+                <li>Customers book or send requests online</li>
+                <li>Private owner login</li>
+                <li>One page to see and manage everything</li>
+                <li>Your name, colours and services</li>
+                <li>Two rounds of changes</li>
+              </ul>
+              <p class="offer-note">Online payments and text reminders are quoted separately.</p>
+              <div class="card-buttons">
+                <a class="button button-solid" href="index.html?project=booking-app#contact">Ask about an app</a>
+              </div>
+            </div>
+          </li>
+          <li class="card reveal">
+            <div class="card-body">
+              <h3>App rescue</h3>
+              <p class="offer-price">$350 CAD</p>
+              <p>For apps started in a tool like Lovable or Bolt that are broken or stuck.</p>
+              <ul class="offer-list">
+                <li>I look through your app first</li>
+                <li>Up to 3 agreed problems fixed in 5 working days</li>
+                <li>A plain-English report of what I found and fixed</li>
+                <li>If it needs more, you get a clear price before any extra work</li>
+              </ul>
+              <div class="card-buttons">
+                <a class="button button-solid" href="index.html?project=app-rescue#contact">Ask about a rescue</a>
+              </div>
+            </div>
+          </li>
+        </ul>
+        <p class="offer-terms reveal">Half to start, half when it’s ready. Free fixes for 14 days after launch if something I built doesn’t work. Hosting and domain costs are separate, and the accounts are in your name.</p>
+      </div>
+    </section>
+
     <section class="section contact" id="contact">
       <div class="wrap contact-grid">
         <div class="reveal">
@@ -261,8 +324,8 @@
           <p>Tell me what you need and I’ll reply by email.</p>
         </div>
         <form class="contact-form reveal" id="contact-form" action="https://formspree.io/f/xaejvgwk" method="POST">
-          <!-- script.js fills this in when someone comes from a case study page -->
-          <p class="asking-about" hidden>You’re asking about: <strong></strong></p>
+          <!-- script.js fills this in when someone comes from an offer or a case study page -->
+          <p class="asking-about" tabindex="-1" hidden>You’re asking about: <strong></strong></p>
           <input type="hidden" name="project" disabled>
           <!-- Spam trap: people never see this, and Formspree ignores messages that fill it in -->
           <div class="spam-trap" aria-hidden="true">
