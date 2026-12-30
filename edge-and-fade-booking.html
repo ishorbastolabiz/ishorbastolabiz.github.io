@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edge &amp; Fade Booking: online booking demo | Ishor</title>
+  <meta name="description" content="A demo booking app for a fictional barber shop. Customers pick a free time themselves, and the owner sees each day’s bookings in one place.">
+  <meta name="theme-color" content="#0d1322">
+  <link rel="canonical" href="https://ishorbastolabiz.github.io/edge-and-fade-booking.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Edge &amp; Fade Booking: online booking demo | Ishor">
+  <meta property="og:description" content="A demo booking app for a fictional barber shop. Customers pick a free time themselves, and the owner sees each day’s bookings in one place.">
+  <meta property="og:url" content="https://ishorbastolabiz.github.io/edge-and-fade-booking.html">
+  <meta property="og:image" content="https://ishorbastolabiz.github.io/images/case-studies/edge-and-fade-booking-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The first booking step, with a list of services and prices">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 5h20l4 11a4.65 4.65 0 0 1-9.33 0 4.65 4.65 0 0 1-9.34 0A4.65 4.65 0 0 1 2 16z' fill='%23f6bd3b'/%3E%3Cpath d='M6 23v5h20v-5' fill='none' stroke='%23f6bd3b' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/bricolage-grotesque-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/figtree-400-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <!-- Lets the CSS know JavaScript is on, so nothing stays hidden without it -->
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="logo" href="index.html"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 5h20l4 11a4.65 4.65 0 0 1-9.33 0 4.65 4.65 0 0 1-9.34 0A4.65 4.65 0 0 1 2 16z" fill="currentColor"/><path d="M6 23v5h20v-5" fill="none" stroke="currentColor" stroke-width="3"/></svg>Ishor</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="index.html#websites">Websites</a>
+        <a href="index.html#apps">Web apps</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="case-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html#apps">Web apps</a> <span aria-hidden="true">/</span> <span aria-current="page">Edge &amp; Fade Booking</span></nav>
+        <h1>Customers book themselves in. <span class="accent">You see the whole day.</span></h1>
+        <p class="hero-intro">For barber shops and salons that take bookings by phone or message.</p>
+        <p class="demo-note">This is a demo I designed and built for a fictional barber shop. It is not client work.</p>
+        <video class="case-video" controls playsinline preload="metadata" width="1920" height="1080" poster="images/case-studies/edge-and-fade-booking-poster.jpg" aria-label="Video: how Edge &amp; Fade Booking works">
+          <source src="videos/edge-and-fade-booking.mp4" type="video/mp4">
+          <a href="videos/edge-and-fade-booking.mp4">Watch the video</a>
+        </video>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="wrap case-grid reveal">
+        <h2>The problem</h2>
+        <p class="case-text">When you’re with a customer, you can’t always answer the phone. Some callers won’t try again. And when bookings are spread across calls, texts and a notebook, it’s easy to give the same time to two people.</p>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="wrap case-grid reveal">
+        <h2>What I built</h2>
+        <ul class="points">
+            <li>Customers pick a service, a barber, a day and a time. They don’t need an account.</li>
+            <li>Only free times are shown, and the system won’t book the same barber twice at once.</li>
+            <li>Your opening hours are built in, so nobody can book when you’re closed or too close to closing time.</li>
+            <li>You log in to see each day’s bookings, sorted by barber, and can cancel one if plans change.</li>
+            <li>Customers’ names and phone numbers are shown only to the owner.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="case-section">
+      <div class="wrap">
+        <h2 class="sr-only">Screenshots</h2>
+        <div class="shots reveal">
+          <figure>
+            <img src="images/case-studies/edge-and-fade-booking-1.webp" alt="Booking step 1: six services with their prices and lengths" width="1680" height="1050" loading="lazy" decoding="async">
+            <figcaption>Customers start by picking a service, with the price and length shown.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/case-studies/edge-and-fade-booking-2.webp" alt="Booking step 4: a grid of free times for one day" width="1680" height="1050" loading="lazy" decoding="async">
+            <figcaption>Then they pick a time that’s still free.</figcaption>
+          </figure>
+        </div>
+        <p class="tools-line">Built with React, Supabase and Vercel.</p>
+        <div class="buttons">
+          <a class="button button-solid" href="https://barber-booking-one-xi.vercel.app/" target="_blank" rel="noopener">Try the live demo<span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="button button-outline" href="index.html?project=edge-and-fade-booking#contact">Ask about something like this</a>
+        </div>
+        <p class="small-print">It’s a demo, so please use a made-up name and phone number.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <a class="logo" href="index.html"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 5h20l4 11a4.65 4.65 0 0 1-9.33 0 4.65 4.65 0 0 1-9.34 0A4.65 4.65 0 0 1 2 16z" fill="currentColor"/><path d="M6 23v5h20v-5" fill="none" stroke="currentColor" stroke-width="3"/></svg>Ishor</a>
+      <p>Ontario, Canada</p>
+      <a class="footer-link" href="https://github.com/ishorbastolabiz" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+    </div>
+  </footer>
+</body>
+</html>

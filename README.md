@@ -12,6 +12,8 @@ Anyone who wants to see my work, especially local business owners.
 
 - Business websites and web apps, with the tools used for each
 - Screenshots and live links
+- Case study pages with a short video for Edge & Fade Booking, Client Portal and KindReply
+- Contact form
 - Phone menu and responsive layout
 
 ## How it's built
@@ -25,4 +27,6 @@ There is nothing to install. Download the repository and open `index.html` in a 
 
 ## Data and privacy
 
-The page has no forms, saves nothing and loads its fonts and images from its own files.
+The site saves nothing and loads its fonts, images and videos from its own files. Contact form
+messages, including name and email, are sent to [Formspree](https://formspree.io), which passes them
+on to me.
