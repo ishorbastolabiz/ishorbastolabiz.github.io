@@ -6,7 +6,7 @@ My portfolio: the websites and web apps I have made, with live links.
 
 ## Who it's for
 
-Anyone who wants to see my work, especially local business owners.
+Anyone who wants to see my work, especially small business owners.
 
 ## Features
 
