@@ -182,14 +182,9 @@ main:focus {
 }
 
 /* ---------- Hero (home page only) ---------- */
-
-/* The 9rem left over lets the next heading show at the bottom of the screen */
 .hero {
   position: relative;
-  display: flex;
-  align-items: center;
-  min-height: calc(100svh - var(--header-height) - 9rem);
-  padding: 5rem 0 6rem;
+  padding-top: clamp(3.5rem, 6vw, 5rem);
 }
 
 /* The moving dots, drawn by script.js */
@@ -229,10 +224,70 @@ main:focus {
   background: var(--bg);
 }
 
+/* Four short promises along the bottom of the hero */
+.promises {
+  display: grid;
+  gap: 1rem 1.5rem;
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.promises li {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.promises svg {
+  flex: none;
+  width: 1.1rem;
+  height: 1.1rem;
+  margin-top: 0.25rem;
+  color: var(--accent);
+}
+
+.promises p {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.promises strong {
+  display: block;
+  color: var(--text);
+  font-size: 1.0625rem;
+  font-weight: 600;
+}
+
+/* Keeps the next heading close to the promises */
+.hero + .section {
+  padding-top: clamp(2rem, 4vw, 3.5rem);
+}
+
+@media (min-width: 380px) {
+  .promises {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1000px) {
+  .promises {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
 /* Short, wide screens such as laptops: less space, so the next heading still shows */
-@media (min-width: 1000px) and (max-height: 899px) {
+@media (min-width: 1000px) and (max-height: 829px) {
   .hero {
-    padding: 1.5rem 0;
+    padding-top: 2rem;
+  }
+
+  .promises {
+    margin-top: 2.25rem;
+    padding: 1.25rem 0;
+  }
+
+  .hero + .section {
+    padding-top: 2rem;
   }
 }
 
