@@ -52,12 +52,14 @@ h1,
 h2,
 h3,
 p,
-ul {
+ul,
+ol {
   margin: 0;
   padding: 0;
 }
 
-ul {
+ul,
+ol {
   list-style: none;
 }
 
@@ -140,7 +142,7 @@ main:focus {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: var(--header-height);
+  min-height: var(--header-height); /* can grow if the links wrap without JavaScript */
 }
 
 .logo {
@@ -161,7 +163,7 @@ main:focus {
 
 .site-nav {
   display: flex;
-  gap: 2.25rem;
+  gap: clamp(1.25rem, 3.5vw, 2.25rem);
 }
 
 .site-nav a {
@@ -357,6 +359,43 @@ h1 {
   }
 }
 
+/* ---------- How I work ---------- */
+.how-i-work {
+  border-top: 1px solid var(--line);
+}
+
+.step-number {
+  margin-bottom: 0.6rem;
+  color: var(--accent);
+  font: 700 2rem/1.2 var(--heading-font);
+}
+
+.cards-steps .card p {
+  margin-bottom: 0;
+}
+
+/* Two to a row, with the fifth step across the full width */
+@media (min-width: 640px) {
+  .cards-steps .card:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Three steps, then two wider ones, so there is no gap at the end */
+@media (min-width: 1000px) {
+  .cards-steps {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .cards-steps .card {
+    grid-column: span 2;
+  }
+
+  .cards-steps .card:nth-child(n + 4) {
+    grid-column: span 3;
+  }
+}
+
 /* ---------- Offers ---------- */
 .offers {
   border-top: 1px solid var(--line);
@@ -401,16 +440,6 @@ h1 {
   .cards-offers {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
-}
-
-/* ---------- Business page link ---------- */
-.callout {
-  border-top: 1px solid var(--line);
-}
-
-.callout p {
-  margin: 1rem 0 1.75rem;
-  font-size: 1.125rem;
 }
 
 /* ---------- Contact form ---------- */
